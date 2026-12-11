@@ -33,7 +33,7 @@ const SubscriptionCard = ({name,price,currency,icon,billing,color,category,plan,
                                     Payment:
                                 </Text>
                                 <Text className="sub-value" numberOfLines={1} ellipsizeMode="tail">
-                                    {paymentMethod?.trim()}
+                                    {paymentMethod?.trim()??"Not provided"}
                                 </Text>
                             </View>
                         </View>
@@ -43,7 +43,7 @@ const SubscriptionCard = ({name,price,currency,icon,billing,color,category,plan,
                                     Category:
                                 </Text>
                                 <Text className="sub-value" numberOfLines={1} ellipsizeMode="tail">
-                                    {category?.trim()}
+                                    {(category?.trim() || plan?.trim()) ?? "Not provided"}
                                 </Text>
                             </View>
                         </View>
@@ -53,7 +53,7 @@ const SubscriptionCard = ({name,price,currency,icon,billing,color,category,plan,
                                     Started:
                                 </Text>
                                 <Text className="sub-value" numberOfLines={1} ellipsizeMode="tail">
-                                    {startDate ? formatSubscriptionDateTime(startDate) : ""}
+                                    {startDate ? formatSubscriptionDateTime(startDate) : "Not provided"}
                                 </Text>
                             </View>
                         </View>
@@ -63,7 +63,7 @@ const SubscriptionCard = ({name,price,currency,icon,billing,color,category,plan,
                                     Renewal date:
                                 </Text>
                                 <Text className="sub-value" numberOfLines={1} ellipsizeMode="tail">
-                                    {renewalDate ? formatSubscriptionDateTime(renewalDate) : ""}
+                                    {renewalDate ? formatSubscriptionDateTime(renewalDate) : "Not provided"}
                                 </Text>
                             </View>
                         </View>
@@ -73,7 +73,7 @@ const SubscriptionCard = ({name,price,currency,icon,billing,color,category,plan,
                                     Status:
                                 </Text>
                                 <Text className="sub-value" numberOfLines={1} ellipsizeMode="tail">
-                                    {status ? formatStatusLabel(status): ""}
+                                    {status ? formatStatusLabel(status): "Not provided"}
                                 </Text>
                             </View>
                         </View>

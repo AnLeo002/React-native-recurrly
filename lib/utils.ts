@@ -1,4 +1,5 @@
-import dayjs from 'dayjs';
+im port dayjs from 'dayjs';
+
 export const formatCurrency = (value:number,currency:string="USD")=>{
     try{
         return new Intl.NumberFormat("en-US",{
@@ -8,8 +9,7 @@ export const formatCurrency = (value:number,currency:string="USD")=>{
             maximumFractionDigits:2,
         }).format(value);
     }catch (e){
-        const formattedValue = value.toFixed(2);
-        return `${formattedValue}`;
+        return value.toFixed(2);
     }
 }
 export const formatSubscriptionDateTime = (value?: string):string =>{
