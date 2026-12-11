@@ -5,17 +5,24 @@
 @import "nativewind/theme";
 
 @theme {
-    --color-background: #fff9e3;
+    --color-background: #f8f8f8;
     --color-foreground: #081126;
     --color-card: #fff8e7;
     --color-muted: #f6eecf;
     --color-muted-foreground: rgba(0, 0, 0, 0.6);
     --color-primary: #081126;
-    --color-accent: #ea7a53;
+    --color-accent: #4a62ff;
     --color-border: rgba(0, 0, 0, 0.1);
     --color-success: #16a34a;
     --color-destructive: #dc2626;
     --color-subscription: #8fd1bd;
+
+    --font-sans: sans-regular;
+    --font-sans-light: sans-light;
+    --font-sans-medium: sans-medium;
+    --font-sans-semibold: sans-semibold;
+    --font-sans-extrabold: sans-extrabold;
+    --font-sans-bold: sans-bold;
 
     --spacing-0: 0px;
     --spacing-1: 4px;
@@ -63,7 +70,7 @@
     }
 
     .home-header {
-        @apply mb-2.5 flex-row items-center justify-between;
+        @apply mb-1 flex-row items-center justify-between;
     }
 
     .home-user {
@@ -71,7 +78,7 @@
     }
 
     .home-avatar {
-        @apply size-16 rounded-full;
+        @apply size-12 rounded-full;
     }
 
     .home-user-name {
@@ -79,15 +86,15 @@
     }
 
     .home-add-icon {
-        @apply size-12;
+        @apply size-8;
     }
 
     .home-balance-card {
-        @apply my-2.5 min-h-50 justify-between gap-5 rounded-bl-4xl rounded-tr-4xl bg-accent p-6;
+        @apply my-2 min-h-20 justify-between gap-2 rounded-bl-4xl rounded-tr-4xl bg-accent p-6;
     }
 
     .home-balance-label {
-        @apply text-xl font-sans-semibold text-white/80;
+        @apply text-lg font-sans-semibold text-white/80;
     }
 
     .home-balance-row {
@@ -95,11 +102,11 @@
     }
 
     .home-balance-amount {
-        @apply text-4xl font-sans-extrabold text-white;
+        @apply text-3xl font-sans-extrabold text-white;
     }
 
     .home-balance-date {
-        @apply text-xl font-sans-medium text-white;
+        @apply text-sm font-sans-medium text-white;
     }
 
     .list-head {
